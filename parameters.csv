@@ -1,0 +1,39 @@
+name,unit,expression,value,comment,favorite
+cap_d,mm,54.25 mm,54.25,Outside diameter of the existing cap (the new cap is flush with it),false
+boss_d,mm,37.5 mm,37.5,Raised perforated disc: diameter at the top,false
+boss_d_low,mm,37.25 mm,37.25,Raised perforated disc: diameter near the bottom (slight undercut),false
+boss_h,mm,4.6 mm,4.6,Raised perforated disc: height above the flat shoulder,false
+fit_c,mm,0.15 mm,0.15,Radial clearance between pocket and raised disc,false
+snap_int,mm,0.1 mm,0.1,Snap lip reaches this far inside the disc's top radius (grip); 0 = slip fit,false
+lid_c,mm,0.15 mm,0.15,Radial clearance between lid skirt and cap rebate,false
+bead,mm,0.3 mm,0.3,Lid snap bead height (click strength),false
+plate_t,mm,1.6 mm,1.6,Thickness of the holed top plate,false
+wall,mm,1.6 mm,1.6,Wall thickness round the hollow,false
+hole_d,mm,1.6 mm,1.6,NEW pour hole diameter (the originals are about 4 mm),false
+line_len,mm,22.2 mm,22.2,Centre distance of the outer holes of a straight line of 5 (measured on the original),false
+outer_r,mm,line_len/2,11.1,Radius of the outer ring of 8 holes (every 45 deg),false
+inner_r,mm,outer_r/2,5.55,"Radius of the inner ring of 4 holes (on the diagonals, evenly spaced along the line of 5)",false
+lid_t,mm,1.8 mm,1.8,Lid thickness,false
+skirt_h,mm,2.2 mm,2.2,Lid skirt height (it drops into the rebate round the cap top),false
+skirt_w,mm,1.2 mm,1.2,Lid skirt wall thickness,false
+tab_l,mm,3 mm,3,"Thumb tab: how far it sticks out past the cap, opposite the hinge",false
+tab_w,mm,12 mm,12,Thumb tab width,false
+pin_d,mm,2 mm,2,Pin hole: 1.75 mm filament pin plus clearance,false
+kr,mm,2.4 mm,2.4,Hinge knuckle radius,false
+kgap,mm,0.4 mm,0.4,Hinge clearance between knuckles,false
+lid_kw,mm,6 mm,6,Lid (middle) knuckle width,false
+base_kw,mm,5 mm,5,"Cap (outer) knuckle width, each",false
+R,mm,cap_d/2,27.125,Outside radius,false
+pocket_r,mm,boss_d/2 + fit_c,18.9,Pocket radius,false
+salt_gap,mm,0.8 mm,0.8,"Gap between the old perforated top and the new plate, so salt reaches every new hole",false
+pocket_h,mm,boss_h + salt_gap,5.4,Pocket depth,false
+snap_r,mm,boss_d/2 - snap_int,18.65,Snap lip inner radius at the mouth,false
+H,mm,pocket_h + plate_t,7,Cap height (top face),false
+reb_r,mm,R - skirt_w - lid_c,25.775,Rebate radius round the cap top (lid skirt sits outside it),false
+bead_z,mm,H - skirt_h + 0.7 mm,5.5,Height of the snap bead / groove centre,false
+hol_i,mm,pocket_r + 0.5 mm + wall,21,Hollow inner radius,false
+hol_o,mm,reb_r - 0.4 mm - wall,23.775,Hollow outer radius,false
+span_m,mm,lid_kw/2,3,Half width of the lid knuckle,false
+span_o,mm,span_m + kgap + base_kw,8.4,Half width of the whole hinge,false
+ax_x,mm,R + kr - 0.4 mm,29.125,Hinge axis X,false
+ax_z,mm,H - kr,4.6,"Hinge axis Z (knuckles flush with the cap top, so it prints flat)",false

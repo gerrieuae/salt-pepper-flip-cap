@@ -1,0 +1,919 @@
+{
+ "commands": [
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "cap_d",
+    "expression": "54.25 mm",
+    "comment": "Outside diameter of the existing cap (the new cap is flush with it)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "boss_d",
+    "expression": "37.5 mm",
+    "comment": "Raised perforated disc: diameter at the top"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "boss_d_low",
+    "expression": "37.25 mm",
+    "comment": "Raised perforated disc: diameter near the bottom (slight undercut)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "boss_h",
+    "expression": "4.6 mm",
+    "comment": "Raised perforated disc: height above the flat shoulder"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "fit_c",
+    "expression": "0.15 mm",
+    "comment": "Radial clearance between pocket and raised disc"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "snap_int",
+    "expression": "0.1 mm",
+    "comment": "Snap lip reaches this far inside the disc's top radius (grip); 0 = slip fit"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lid_c",
+    "expression": "0.15 mm",
+    "comment": "Radial clearance between lid skirt and cap rebate"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bead",
+    "expression": "0.3 mm",
+    "comment": "Lid snap bead height (click strength)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "plate_t",
+    "expression": "1.6 mm",
+    "comment": "Thickness of the holed top plate"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "wall",
+    "expression": "1.6 mm",
+    "comment": "Wall thickness round the hollow"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hole_d",
+    "expression": "1.6 mm",
+    "comment": "NEW pour hole diameter (the originals are about 4 mm)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "line_len",
+    "expression": "22.2 mm",
+    "comment": "Centre distance of the outer holes of a straight line of 5 (measured on the original)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "outer_r",
+    "expression": "line_len/2",
+    "comment": "Radius of the outer ring of 8 holes (every 45 deg)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "inner_r",
+    "expression": "outer_r/2",
+    "comment": "Radius of the inner ring of 4 holes (on the diagonals, evenly spaced along the line of 5)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lid_t",
+    "expression": "1.8 mm",
+    "comment": "Lid thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "skirt_h",
+    "expression": "2.2 mm",
+    "comment": "Lid skirt height (it drops into the rebate round the cap top)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "skirt_w",
+    "expression": "1.2 mm",
+    "comment": "Lid skirt wall thickness"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tab_l",
+    "expression": "3 mm",
+    "comment": "Thumb tab: how far it sticks out past the cap, opposite the hinge"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "tab_w",
+    "expression": "12 mm",
+    "comment": "Thumb tab width"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pin_d",
+    "expression": "2 mm",
+    "comment": "Pin hole: 1.75 mm filament pin plus clearance"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "kr",
+    "expression": "2.4 mm",
+    "comment": "Hinge knuckle radius"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "kgap",
+    "expression": "0.4 mm",
+    "comment": "Hinge clearance between knuckles"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "lid_kw",
+    "expression": "6 mm",
+    "comment": "Lid (middle) knuckle width"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "base_kw",
+    "expression": "5 mm",
+    "comment": "Cap (outer) knuckle width, each"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "R",
+    "expression": "cap_d/2",
+    "comment": "Outside radius"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pocket_r",
+    "expression": "boss_d/2 + fit_c",
+    "comment": "Pocket radius"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "salt_gap",
+    "expression": "0.8 mm",
+    "comment": "Gap between the old perforated top and the new plate, so salt reaches every new hole"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "pocket_h",
+    "expression": "boss_h + salt_gap",
+    "comment": "Pocket depth"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "snap_r",
+    "expression": "boss_d/2 - snap_int",
+    "comment": "Snap lip inner radius at the mouth"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "H",
+    "expression": "pocket_h + plate_t",
+    "comment": "Cap height (top face)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "reb_r",
+    "expression": "R - skirt_w - lid_c",
+    "comment": "Rebate radius round the cap top (lid skirt sits outside it)"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "bead_z",
+    "expression": "H - skirt_h + 0.7 mm",
+    "comment": "Height of the snap bead / groove centre"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hol_i",
+    "expression": "pocket_r + 0.5 mm + wall",
+    "comment": "Hollow inner radius"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "hol_o",
+    "expression": "reb_r - 0.4 mm - wall",
+    "comment": "Hollow outer radius"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "span_m",
+    "expression": "lid_kw/2",
+    "comment": "Half width of the lid knuckle"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "span_o",
+    "expression": "span_m + kgap + base_kw",
+    "comment": "Half width of the whole hinge"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ax_x",
+    "expression": "R + kr - 0.4 mm",
+    "comment": "Hinge axis X"
+   }
+  },
+  {
+   "command": "parameters.add",
+   "params": {
+    "name": "ax_z",
+    "expression": "H - kr",
+    "comment": "Hinge axis Z (knuckles flush with the cap top, so it prints flat)"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Sk_Cap_Section",
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "closed": true,
+    "points": [
+     [
+      0,
+      "pocket_h"
+     ],
+     [
+      0,
+      "H"
+     ],
+     [
+      "reb_r",
+      "H"
+     ],
+     [
+      "reb_r",
+      "bead_z + 0.4 mm"
+     ],
+     [
+      "reb_r - 0.4 mm",
+      "bead_z"
+     ],
+     [
+      "reb_r",
+      "bead_z - 0.4 mm"
+     ],
+     [
+      "reb_r",
+      "H - skirt_h"
+     ],
+     [
+      "R",
+      "H - skirt_h"
+     ],
+     [
+      "R",
+      0
+     ],
+     [
+      "hol_o",
+      0
+     ],
+     [
+      "hol_o",
+      "H - plate_t"
+     ],
+     [
+      "hol_i",
+      "H - plate_t"
+     ],
+     [
+      "hol_i",
+      0
+     ],
+     [
+      "pocket_r + 0.5 mm",
+      0
+     ],
+     [
+      "snap_r",
+      "pocket_r + 0.5 mm - snap_r"
+     ],
+     [
+      "snap_r",
+      "pocket_r + 0.7 mm - snap_r"
+     ],
+     [
+      "pocket_r",
+      "0.7 mm + 0.5 mm"
+     ],
+     [
+      "pocket_r",
+      "pocket_h"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "name": "Cap_Body",
+    "sketch": "Sk_Cap_Section",
+    "axis": "Z",
+    "profiles": "all",
+    "operation": "new",
+    "body_name": "Cap"
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Sk_Holes",
+    "plane": "XY",
+    "offset": "pocket_h - 0.5 mm"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     0
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*inner_r*0.70711",
+     "1*inner_r*0.70711"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*inner_r*0.70711",
+     "-1*inner_r*0.70711"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*inner_r*0.70711",
+     "1*inner_r*0.70711"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*inner_r*0.70711",
+     "-1*inner_r*0.70711"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "outer_r",
+     0
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-outer_r",
+     0
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     "outer_r"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     0,
+     "-outer_r"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*outer_r*0.70711",
+     "1*outer_r*0.70711"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "1*outer_r*0.70711",
+     "-1*outer_r*0.70711"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*outer_r*0.70711",
+     "1*outer_r*0.70711"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.circle.center",
+   "params": {
+    "center": [
+     "-1*outer_r*0.70711",
+     "-1*outer_r*0.70711"
+    ],
+    "diameter": "hole_d"
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.extrude",
+   "params": {
+    "name": "Pour_Holes",
+    "sketch": "Sk_Holes",
+    "distance": "plate_t + 1 mm",
+    "profiles": "all",
+    "operation": "cut",
+    "targets": [
+     "Cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Knuckle_Block_L",
+    "length": "ax_x - R + 1 mm",
+    "width": "base_kw",
+    "height": "H",
+    "corner": [
+     "R - 1 mm",
+     "-span_o",
+     0
+    ],
+    "operation": "join",
+    "targets": [
+     "Cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Knuckle_L",
+    "radius": "kr",
+    "height": "base_kw",
+    "base": [
+     "ax_x",
+     "-span_o",
+     "ax_z"
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Knuckle_Block_R",
+    "length": "ax_x - R + 1 mm",
+    "width": "base_kw",
+    "height": "H",
+    "corner": [
+     "R - 1 mm",
+     "span_m + kgap",
+     0
+    ],
+    "operation": "join",
+    "targets": [
+     "Cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Knuckle_R",
+    "radius": "kr",
+    "height": "base_kw",
+    "base": [
+     "ax_x",
+     "span_m + kgap",
+     "ax_z"
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lid_Knuckle_Clear",
+    "radius": "kr + kgap",
+    "height": "lid_kw + 2*kgap - 0.1 mm",
+    "base": [
+     "ax_x",
+     "-span_m - kgap + 0.05 mm",
+     "ax_z"
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "targets": [
+     "Cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lid_Arm_Clear",
+    "length": "10 mm",
+    "width": "lid_kw + 2*kgap - 0.1 mm",
+    "height": "10 mm",
+    "corner": [
+     "R - 1.4 mm",
+     "-span_m - kgap + 0.05 mm",
+     "ax_z"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Cap"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Cap_Pin_Hole",
+    "radius": "pin_d/2",
+    "height": "2*span_o + 2 mm",
+    "base": [
+     "ax_x",
+     "-span_o - 1 mm",
+     "ax_z"
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "targets": [
+     "Cap"
+    ]
+   }
+  },
+  {
+   "command": "sketch.create",
+   "params": {
+    "name": "Sk_Lid_Section",
+    "plane": {
+     "origin": [
+      0,
+      0,
+      0
+     ],
+     "x_dir": [
+      1,
+      0,
+      0
+     ],
+     "y_dir": [
+      0,
+      0,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "command": "sketch.line",
+   "params": {
+    "closed": true,
+    "points": [
+     [
+      0,
+      "H"
+     ],
+     [
+      0,
+      "H + lid_t"
+     ],
+     [
+      "R",
+      "H + lid_t"
+     ],
+     [
+      "R",
+      "H - skirt_h"
+     ],
+     [
+      "R - skirt_w",
+      "H - skirt_h"
+     ],
+     [
+      "R - skirt_w",
+      "bead_z - bead - 0.1 mm"
+     ],
+     [
+      "R - skirt_w - bead",
+      "bead_z"
+     ],
+     [
+      "R - skirt_w",
+      "bead_z + bead + 0.1 mm"
+     ],
+     [
+      "R - skirt_w",
+      "H"
+     ]
+    ]
+   }
+  },
+  {
+   "command": "sketch.finish",
+   "params": {}
+  },
+  {
+   "command": "solid.revolve",
+   "params": {
+    "name": "Lid_Body",
+    "sketch": "Sk_Lid_Section",
+    "axis": "Z",
+    "profiles": "all",
+    "operation": "new",
+    "body_name": "Lid"
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Skirt_Hinge_Cut",
+    "length": "10 mm",
+    "width": "2*span_o + 6 mm",
+    "height": "skirt_h + 1 mm",
+    "corner": [
+     "R - skirt_w - bead - 0.2 mm",
+     "-span_o - 3 mm",
+     "H - skirt_h - 1 mm"
+    ],
+    "operation": "cut",
+    "targets": [
+     "Lid"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Lid_Arm",
+    "length": "ax_x - R + 1 mm",
+    "width": "lid_kw",
+    "height": "H + lid_t - ax_z",
+    "corner": [
+     "R - 1 mm",
+     "-span_m",
+     "ax_z"
+    ],
+    "operation": "join",
+    "targets": [
+     "Lid"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lid_Knuckle",
+    "radius": "kr",
+    "height": "lid_kw",
+    "base": [
+     "ax_x",
+     "-span_m",
+     "ax_z"
+    ],
+    "axis": "Y",
+    "operation": "join",
+    "targets": [
+     "Lid"
+    ]
+   }
+  },
+  {
+   "command": "solid.cylinder",
+   "params": {
+    "name": "Lid_Pin_Hole",
+    "radius": "pin_d/2",
+    "height": "2*span_o + 2 mm",
+    "base": [
+     "ax_x",
+     "-span_o - 1 mm",
+     "ax_z"
+    ],
+    "axis": "Y",
+    "operation": "cut",
+    "targets": [
+     "Lid"
+    ]
+   }
+  },
+  {
+   "command": "solid.box",
+   "params": {
+    "name": "Thumb_Tab",
+    "length": "tab_l + 1 mm",
+    "width": "tab_w",
+    "height": "lid_t",
+    "corner": [
+     "-R - tab_l",
+     "-tab_w/2",
+     "H"
+    ],
+    "operation": "join",
+    "targets": [
+     "Lid"
+    ]
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Cap"
+    ],
+    "color": "#d9d9d9"
+   }
+  },
+  {
+   "command": "appearance.assign",
+   "params": {
+    "bodies": [
+     "Lid"
+    ],
+    "color": "#4f8fd6"
+   }
+  },
+  {
+   "command": "body.print_face",
+   "params": {
+    "body": "Cap",
+    "point": [
+     -22,
+     0,
+     7.0
+    ]
+   }
+  },
+  {
+   "command": "body.print_face",
+   "params": {
+    "body": "Lid",
+    "point": [
+     0,
+     0,
+     8.8
+    ]
+   }
+  }
+ ]
+}

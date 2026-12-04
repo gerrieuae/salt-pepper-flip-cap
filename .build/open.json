@@ -1,0 +1,5 @@
+{"commands":[
+ {"command":"solid.move","params":{"bodies":["Lid"],"translate":[-29.125,0,-4.6]}},
+ {"command":"solid.move","params":{"bodies":["Lid"],"axis":[0,1,0],"angle":"110 deg"}},
+ {"command":"solid.move","params":{"bodies":["Lid"],"translate":[29.125,0,4.6]}}
+]}

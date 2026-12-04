@@ -1,0 +1,4 @@
+{"commands":[
+{"command":"file.export_3mf","params":{"path":"C:\\Users\\gerri\\SolidcraftDesigns\\saltPepper\\Salt_Cap.3mf","bodies":["Cap"],"quality":"fine"}},
+{"command":"file.export_3mf","params":{"path":"C:\\Users\\gerri\\SolidcraftDesigns\\saltPepper\\Salt_Lid.3mf","bodies":["Lid"],"quality":"fine"}},
+{"command":"parameters.export","params":{"path":"C:\\Users\\gerri\\SolidcraftDesigns\\saltPepper\\parameters.csv"}}]}
